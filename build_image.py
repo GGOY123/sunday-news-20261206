@@ -291,12 +291,12 @@ def world_strip(d, x, y, w, h):
                 py = y + (by + bh * r / rows) * h
                 d.ellipse([px * S, py * S, (px + 3) * S, (py + 3) * S], fill=(160, 195, 220))
     labels = [
-        ("N.AMERICA 9", 0.06),
-        ("S.AMERICA 2", 0.20),
+        ("N.AMERICA 10", 0.06),
+        ("S.AMERICA 1", 0.20),
         ("EUROPE 5", 0.42),
-        ("AFRICA 4", 0.54),
-        ("ASIA 13", 0.68),
-        ("OCEANIA 3", 0.84),
+        ("AFRICA 3", 0.54),
+        ("ASIA 16", 0.68),
+        ("OCEANIA 1", 0.84),
     ]
     d.rectangle([x * S, (y + h - 16) * S, (x + w) * S, (y + h) * S], fill=NAVY)
     for text, fx in labels:
@@ -316,23 +316,21 @@ def world_strip(d, x, y, w, h):
 
 # ---------------------------------------------------------------- content
 RAIL = [
-    ("columns", "6 DEC", "ANI / LOKMAT", "Eisenkot welcomes 6 breakaways",
-     "Opposition leader hails Bennett defectors' courage in Tel Aviv; his bloc held 48 seats, still short of the 61-seat majority."),
-    ("tunnel", "5 DEC ->", "AFP", "China tunnel fire kills 26",
-     "Truck blaze traps drivers in an eastern expressway tunnel; state media reports 26 dead as rescue work ends."),
-    ("mine", "5 DEC ->", "SCMP", "Pakistan mine: 8 hostages dead",
-     "Forces kill all 7 Reko Diq gunmen; dead include 1 Australian, 2 South Africans and 5 Pakistanis. One soldier also killed."),
-    ("star", "5 DEC ->", "BBC / AP", "First US execution since 1961",
-     "Nidal Hasan faces a Fort Hood firing squad for murdering 13. Trump calls it an act of justice."),
+    ("columns", "6 DEC", "TIMES OF ISRAEL", "Eisenkot faces midnight deadline",
+     "Yashar reaches 27 seats, even with Likud; bloc holds 47. He must tell Herzog by 23:59 if he can govern."),
+    ("shield", "6 DEC", "REUTERS / AP", "Israel kills Hamas chief Sabih",
+     "Pre-dawn Gaza City strike kills the 5th Hamas military chief since 2023. Shifa: 6 dead, 8 wounded."),
+    ("shield", "6 DEC", "REUTERS", "Russia hits Kyiv, Kaniv dam; 12 dead",
+     "Ballistic missiles strike Kyiv and the Dnipro dam; road closed. 25 cruise missiles, 123 drones fired."),
+    ("mine", "6 DEC", "SCMP / PTI", "Pakistan mine: 8 hostages dead",
+     "All 7 Reko Diq gunmen killed. India calls Pakistan's 'Indian proxy' claim baseless propaganda."),
 ]
 
 GRID = [
-    ("shield", "6 DEC", "JAPAN TODAY", "UK: 600,000 Russians killed",
-     "Britain's spy chief puts Russian deaths in Ukraine above 600,000 in nearly five years of full-scale war."),
+    ("shield", "6 DEC", "CIA / EUROPE SAYS", "CIA: no peace before spring",
+     "Ratcliffe: Putin unlikely to seek a Ukraine deal before spring 2027."),
     ("coin", "6 DEC", "AP / UDN", "Trump warns of 300% tariffs",
      "At the Reagan Library he defends his foreign policy after electoral setbacks and threatens firms not building in the US."),
-    ("chip", "4 DEC ->", "LTN", "TSMC breaks ground on Arizona fab 5",
-     "Trump joins Cook, Su, Tan, Amon; chiefs press for wafers. Total: $265B."),
     ("doc", "6 DEC", "UDN", "Nvidia delays filing; Huang probed",
      "10-Q held over control weaknesses. Huang faces an independent probe."),
     ("lock", "6 DEC", "THE VERGE", "AI models crack crypto maths",
@@ -349,34 +347,36 @@ GRID = [
      "Jose Marcos Izaguirre, 48, is critical but stable after agents stop his family crew en route to paint a gym."),
     ("doc", "6 DEC", "BBC / SCMP", "Mangione: 'I am not a hero'",
      "Lawyers seek a 25-year maximum as he apologises to the Thompson family before federal sentencing."),
-    ("tent", "6 DEC", "AP", "Gaza floods threaten tent families",
-     "Floodwater raises health risks for displaced families, UN warns."),
+    ("tunnel", "5 DEC ->", "AFP / CCTV", "China tunnel fire kills 26",
+     "Truck blaze in the Jikeng Tunnel, Fujian, kills 26, mostly bus passengers, state media reports."),
+    ("star", "5 DEC ->", "BBC / AP", "First US execution since 1961",
+     "Nidal Hasan faces a Fort Hood firing squad for murdering 13. Trump calls it an act of justice."),
 ]
 
 SPORT = [
-    ("chess", "5 DEC ->", "TAFS", "Sindarov 5.5-3.5 Gukesh",
-     "Game 9 drawn in Geneva. Sindarov needs 2 points for the title."),
-    ("chess", "6 DEC", "CHESSBINDER", "London: 12 share the lead",
-     "Sunday rounds 6-10 from 10:30 UTC. Carlsen among 12 on 5/5."),
-    ("ball", "5 DEC ->", "TAFS", "Chelsea 3-0 Liverpool",
-     "Caicedo, Emegha, Estevao score; Barcola sent off. Chelsea up to 6th."),
-    ("ball", "6 DEC", "WINGJAY", "Sunday: derbies + FA Cup",
-     "Tottenham-Arsenal 16:30; Newcastle-Sunderland. FA Cup ties today."),
+    ("chess", "6 DEC", "CHESS.COM", "Gukesh must win Game 10",
+     "White vs Sindarov, trails 3.5-5.5. Nakamura: 'last opportunity'."),
+    ("chess", "6 DEC", "CHESSBINDER", "London: 6 lead on 6/6",
+     "Abdusattorov, Adams, Nihal perfect. Carlsen 5.5 chases."),
+    ("ball", "6 DEC", "REUTERS", "Hadjar leads F1 finale grid",
+     "Maiden pole Sat beats Antonelli, Verstappen. Race Sun, Abu Dhabi."),
+    ("ball", "6 DEC", "VAVEL", "FA Cup: Salisbury v Blackpool",
+     "Tie under way at 12:15. Derbies follow this afternoon."),
 ]
 
 TICKER = [
     "LONDON: corgis in jumpers honour Queen Elizabeth II (6 DEC)",
     "WALTZ becomes White House press secretary 1 Jan 2027 (6 DEC)",
-    "INDIA-CANADA review trade pact before Modi visit 11-12 Dec (6 DEC)",
+    "INDIA-CANADA hold CEPA trade talks in New Delhi (6 DEC)",
     "HENNA joins UNESCO heritage list — India's 17th (6 DEC)",
     "INDONESIA pitches $194B pipeline at Bali forum (6 DEC)",
     "INDIA-ANGOLA sign 7 MoUs (6 DEC)",
     "CRICKET: KL Rahul is India's new ODI vice-captain (6 DEC)",
     "HAITI: record 1.5M displaced, UN migration agency (6 DEC)",
     "EBOLA: 12,515 cases, 6,166 deaths; Nigeria countdown to 7 Dec (6 DEC)",
-    "SOMALIA: suspected cholera +60% in El Nino floods (5 DEC ->)",
-    "NEW ZEALAND still has no government; talks stalled (6 DEC)",
-    "BRAZIL surplus +33% to $7.7B; crude exports +127% (4 DEC ->)",
+    "AUSTRALIA: surfer, 22, killed by shark at Narooma (6 DEC)",
+    "GAMBIA awaits Sunday result; Barrow seeks 3rd term (5 DEC ->)",
+    "ECUADOR: El Nino floods kill 1, 3 missing (6 DEC)",
 ]
 
 
@@ -406,7 +406,7 @@ def build(out_path):
 
     # lead
     lx, ly, lw = M, 122, 632
-    y = tag(d, lx, ly, "6 DEC", "LOKMAT / WSJ / AP  •  LEAD STORY")
+    y = tag(d, lx, ly, "6 DEC", "AP / UKMTO / WSJ  •  LEAD STORY")
     y = text_block(d, lx, y + 2, "HORMUZ IN FLAMES", font(COND_XB, 44), RED, lw, 45, 1)
     y = text_block(
         d, lx, y + 2,
@@ -416,10 +416,10 @@ def build(out_path):
     scene_hormuz(d, lx, y + 4, lw, 104)
     y = y + 112
     bullets = [
-        "Iran says explosions and fires hit five oil tankers in the Strait of Hormuz on Sunday.",
-        "Saudi-led coalition downs a missile bound for Riyadh after launching a 'decisive response' to Houthi attacks.",
+        "IRGC says five tankers exploded during ship-to-ship transfers; AP cannot verify the footage. UKMTO logs 4 incidents off Fujairah.",
+        "India-flagged Desh Viraat hit at Fujairah anchorage; 3 crew evacuated. Saudi downs Riyadh-bound missile; Houthis threaten Aramco HQ.",
         "US probes whether friendly fire downed its F-16 near Iran; Tehran claims the rescue drone boat.",
-        "Guterres in Doha: Hormuz could reopen if Washington respects Iran's nuclear rights. Brent slid toward $90 on Friday.",
+        "Araghchi meets Saudi FM in Doha as Guterres floats a reopening formula tied to Iran's nuclear rights.",
     ]
     for b in bullets:
         d.ellipse([lx * S, (y + 4) * S, (lx + 6) * S, (y + 10) * S], fill=RED)
@@ -493,10 +493,10 @@ def build(out_path):
     )
 
     img = img.resize((W, H), Image.LANCZOS)
-    # Saving the 64-colour palette image directly (not expanded back
-    # to RGB) keeps the PNG near 150 KB; at thumbnail size the flat
-    # palette reads identically to a full-colour save.
-    img = img.quantize(colors=64, method=Image.MEDIANCUT, dither=Image.NONE)
+    # Saving the 48-colour palette image directly (not expanded back
+    # to RGB) keeps the PNG under the v1 size; at thumbnail size the
+    # flat palette reads identically to a full-colour save.
+    img = img.quantize(colors=48, method=Image.MEDIANCUT, dither=Image.NONE)
     img.save(out_path, format="PNG", optimize=True)
     return out_path
 
