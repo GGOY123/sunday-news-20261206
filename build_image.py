@@ -355,13 +355,13 @@ GRID = [
 
 SPORT = [
     ("chess", "6 DEC", "CHESS.COM", "Gukesh must win Game 10",
-     "White vs Sindarov, trails 3.5-5.5. Nakamura: 'last opportunity'."),
-    ("chess", "6 DEC", "CHESS-RESULTS", "London: Nihal, Salem lead 7/7",
-     "After round 7 Carlsen sits 6.5; three rounds left tonight."),
-    ("ball", "6 DEC", "CRASH.NET", "F1: Norris leads McLaren 1-2",
-     "Late in Abu Dhabi finale Norris heads Piastri; Verstappen 3rd."),
-    ("ball", "6 DEC", "TNT SPORTS", "Blackpool win 3-0 at Salisbury",
-     "Hamilton, Yates, Bowler score in FA Cup round 2."),
+     "Game 10 under way in Geneva; trails Sindarov 3.5-5.5."),
+    ("chess", "6 DEC", "CHESSBINDER", "Nihal, Salem lead London 7.5/8",
+     "Carlsen 7/8, half a point back. Final rounds tonight."),
+    ("ball", "6 DEC", "AUTOSPORT", "Verstappen wins Abu Dhabi finale",
+     "Passes Piastri on lap 57; Antonelli 3rd. Hadjar 8th."),
+    ("ball", "6 DEC", "SPORTSRADAR", "Sunderland lead 10-man Newcastle",
+     "Hume penalty 45+5' after Dedic red. Blackpool win 3-0."),
 ]
 
 TICKER = [
